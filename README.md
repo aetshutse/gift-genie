@@ -69,7 +69,7 @@ Example request and response:
 ```json
 // Request: POST /api/gift
 {
-  "userPrompt": "My friend who loves hiphop music has a birthday in 3 days. $50 budget."
+  "userPrompt": "My friend who loves hiphop music has a birthday in 3 days. R800 budget."
 }
 
 // Response: 200 OK

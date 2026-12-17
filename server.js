@@ -48,7 +48,6 @@ const giftRequestLimiter = rateLimit({
   },
 });
 
-// Challenge: See challenge.md for instructions
 app.post("/api/gift", giftRequestLimiter, async (req, res) => {
   const { userPrompt } = req.body;
   if (typeof userPrompt !== "string" || !userPrompt.trim()) {
