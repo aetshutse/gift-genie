@@ -2,10 +2,10 @@
 
 Gift Genie is a full-stack web application that generates tailored gift recommendations from a recipient's interests, budget, and location constraints. It pairs a Vite and vanilla JavaScript frontend with an Express backend that proxies requests to an OpenAI-compatible chat completions API (configured for Groq).
 
-**[Demo](./assets/demo.gif)**
+**[Demo](./assets/gift-demo.gif)**
 
 <p align="center">
-  <img src="./assets/demo.gif" alt="Gift Genie demo" width="800" />
+  <img src="./assets/gift-demo.gif" alt="Gift Genie demo" width="640" />
 </p>
 
 ## Key Features
@@ -50,7 +50,7 @@ The browser client (`index.html`, `index.js`, `utils.js`) collects the prompt, m
    Update `.env` with your values:
    - `AI_KEY`: API key for your AI provider (required)
    - `AI_URL`: OpenAI-compatible base URL (e.g., `https://api.groq.com/openai/v1`)
-   - `AI_MODEL`: Model ID supported by your provider (`.env.example` defaults to `llama-3.3-70b-versatile`)
+   - `AI_MODEL`: Model ID supported by your provider (`.env.example` defaults to `openai/gpt-oss-20b`)
    - `PORT`: Express server port (defaults to `3001` if unset)
 4. Run locally:
    ```bash
